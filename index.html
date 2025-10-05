@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Style Property Showcase</title>
+    <title></title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Heading 1 */
+        h1 {
+            font-size: 32px;
+            color: blue;
+        }
+
+        /* Heading 2 */
+        h2 {
+            font-weight: bold;
+            text-align: center;
+        }
+
+        /* Paragraphs */
+        p:nth-of-type(1) {
+            color: red;
+        }
+
+        p:nth-of-type(2) {
+            font-size: 20px;
+            line-height: 1.5;
+        }
+
+        p:nth-of-type(3) {
+            text-transform: uppercase;
+        }
+
+        p:nth-of-type(4) {
+            letter-spacing: 2px;
+        }
+
+        p:nth-of-type(5) {
+            font-style: italic;
+        }
+
+        /* Span */
+        span {
+            background-color: yellow;
+        }
+
+        /* Divs */
+        div:nth-of-type(1) {
+            padding: 20px;
+            background-color: lightgray;
+        }
+
+        div:nth-of-type(2) {
+            margin: 30px;
+            border: 2px solid black;
+        }
+
+        /* Link */
+        a {
+            color: green;
+            text-decoration: none;
+        }
+
+        /* Button */
+        button {
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+
+        /* Unordered List Items */
+        ul li:nth-of-type(1) {
+            padding: 10px;
+        }
+
+        ul li:nth-of-type(2) {
+            list-style-type: square;
+        }
+
+        ul li:nth-of-type(3) {
+            font-size: 18px;
+        }
+
+        /* Ordered List Items */
+        ol li:nth-of-type(1) {
+            margin-left: 20px;
+        }
+
+        ol li:nth-of-type(2) {
+            font-weight: bold;
+        }
+
+        ol li:nth-of-type(3) {
+            color: purple;
+        }
+
+        /* Image */
+        img {
+            width: 150px;
+            border-radius: 50%;
+        }
+
+        /* Table */
+        th:nth-of-type(1) {
+            background-color: gray;
+        }
+
+        th:nth-of-type(2) {
+            padding: 10px;
+        }
+
+        td:nth-of-type(1) {
+            border: 1px solid black;
+        }
+
+        td:nth-of-type(2) {
+            text-align: center;
+        }
+
+        /* Section */
+        section {
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+        /* Article */
+        article {
+            margin: 40px auto;
+            text-align: justify;
+        }
+
+        /* Form */
+        form {
+            margin-top: 20px;
+            padding: 10px;
+        }
+
+        input[type="text"] {
+            border: 1px solid blue;
+        }
+
+        /* Footer */
+        footer {
+            font-size: 14px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>This is a heading that should be styled with font-size 32px and color blue.</h1>
+    <h2>This is a heading that should be styled with font-weight bold and text-align center.</h2>
+
+    <p>This is a paragraph that should be styled with color red.</p>
+    <p>This is a paragraph that should be styled with font-size 20px and line-height 1.5.</p>
+    <p>This is a paragraph that should be styled with text-transform uppercase.</p>
+    <p>This is a paragraph that should be styled with letter-spacing 2px.</p>
+    <p>This is a paragraph that should be styled with font-style italic.</p>
+
+    <span>This is a span element that should be styled with background-color yellow.</span>
+
+    <div>This is a div that should be styled with padding 20px and background-color lightgray.</div>
+    <div>This is a div that should be styled with margin 30px and border 2px solid black.</div>
+
+    <a href="#">This is a link that should be styled with color green and text-decoration none.</a>
+
+    <button>This is a button that should be styled with background-color blue and color white.</button>
+
+    <ul>
+        <li>This is a list item that should be styled with padding 10px.</li>
+        <li>This is a list item that should be styled with list-style-type square.</li>
+        <li>This is a list item that should be styled with font-size 18px.</li>
+    </ul>
+
+    <ol>
+        <li>This is an ordered list item that should be styled with margin-left 20px.</li>
+        <li>This is an ordered list item that should be styled with font-weight bold.</li>
+        <li>This is an ordered list item that should be styled with color purple.</li>
+    </ol>
+
+    <img src="https://via.placeholder.com/150" alt="Placeholder Image" />
+    <p>This is an image element that should be styled with width 150px and border-radius 50%.</p>
+
+    <table>
+        <tr>
+            <th>This is a table header that should be styled with background-color gray.</th>
+            <th>This is another table header that should be styled with padding 10px.</th>
+        </tr>
+        <tr>
+            <td>This is a table data cell that should be styled with border 1px solid black.</td>
+            <td>This is another table data cell that should be styled with text-align center.</td>
+        </tr>
+    </table>
+
+    <section>This is a section element that should be styled with background-color lightblue and padding 20px.</section>
+
+    <article>This is an article element that should be styled with margin 40px auto and text-align justify.</article>
+
+    <form>
+        This is a form element that should be styled with margin-top 20px and padding 10px.
+        <input type="text" placeholder="This is a text input that should be styled with border 1px solid blue." />
+    </form>
+
+    <footer>This is a footer element that should be styled with font-size 14px and text-align center.</footer>
+
+</body>
+</html>
